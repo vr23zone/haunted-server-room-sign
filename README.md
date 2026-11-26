@@ -14,5 +14,5 @@ One line: the funniest sign for the door of a haunted server room, written for t
 node main.ts
 ```
 
-Writes the sign (119 characters, single line) to `/output/entry.txt`.
+Writes the sign (118 characters, single line) to `/output/entry.txt`.
 Node standard library only; no network access.
